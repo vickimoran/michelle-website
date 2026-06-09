@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Soft glow behind figure -->
+  <circle cx="50" cy="50" r="35" fill="#7a9e7e" opacity="0.06"/>
+  <!-- Chair -->
+  <path d="M30 58 L30 85 L34 85 L34 62 L66 62 L66 85 L70 85 L70 58 Z" fill="#c9a96e" opacity="0.2" stroke="#c9a96e" stroke-width="1"/>
+  <!-- Chair back -->
+  <path d="M30 38 L30 58 L34 58 L34 42 L66 42 L66 58 L70 58 L70 38 Z" fill="#c9a96e" opacity="0.12" stroke="#c9a96e" stroke-width="1"/>
+  <!-- Seated figure - head -->
+  <circle cx="50" cy="26" r="7" fill="#4a7c59" opacity="0.45"/>
+  <!-- Body -->
+  <line x1="50" y1="33" x2="50" y2="55" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <!-- Arms in gentle tai chi push -->
+  <path d="M50 40 Q42 38 36 42 Q32 44 30 48" fill="none" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50 40 Q58 38 64 42 Q68 44 70 48" fill="none" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <!-- Hands -->
+  <circle cx="29" cy="48" r="2.5" fill="#4a7c59" opacity="0.25"/>
+  <circle cx="71" cy="48" r="2.5" fill="#4a7c59" opacity="0.25"/>
+  <!-- Seated legs -->
+  <path d="M50 55 Q44 58 38 62 L38 70" fill="none" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50 55 Q56 58 62 62 L62 70" fill="none" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <!-- Feet -->
+  <ellipse cx="38" cy="72" rx="4" ry="2" fill="#4a7c59" opacity="0.15"/>
+  <ellipse cx="62" cy="72" rx="4" ry="2" fill="#4a7c59" opacity="0.15"/>
+  <!-- Flowing energy arcs -->
+  <path d="M22 44 Q18 36 22 28" fill="none" stroke="#c9a96e" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+  <path d="M78 44 Q82 36 78 28" fill="none" stroke="#c9a96e" stroke-width="1" stroke-linecap="round" opacity="0.4"/>
+  <path d="M20 48 Q14 38 20 26" fill="none" stroke="#c9a96e" stroke-width="0.8" stroke-linecap="round" opacity="0.25"/>
+  <path d="M80 48 Q86 38 80 26" fill="none" stroke="#c9a96e" stroke-width="0.8" stroke-linecap="round" opacity="0.25"/>
+  <!-- Small energy dots -->
+  <circle cx="22" cy="24" r="1.5" fill="#c9a96e" opacity="0.3"/>
+  <circle cx="78" cy="24" r="1.5" fill="#c9a96e" opacity="0.3"/>
+</svg>
