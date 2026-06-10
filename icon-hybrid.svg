@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Yin-yang circle -->
+  <circle cx="50" cy="50" r="46" fill="none" stroke="#4a7c59" stroke-width="1.5" opacity="0.4"/>
+  <!-- Dark (sage) half - left -->
+  <path d="M50 4 A46 46 0 0 0 50 96 C50 96 50 73 50 73 A23 23 0 0 1 50 27 C50 27 50 4 50 4Z" fill="#4a7c59" opacity="0.1"/>
+  <!-- Light (gold) half - right -->
+  <path d="M50 4 A46 46 0 0 1 50 96 C50 96 50 73 50 73 A23 23 0 0 0 50 27 C50 27 50 4 50 4Z" fill="#c9a96e" opacity="0.1"/>
+  <!-- S-curve divider -->
+  <path d="M50 4 C50 4 50 27 50 27A23 23 0 0 0 50 73 C50 73 50 96 50 96" fill="none" stroke="#4a7c59" stroke-width="1.2" opacity="0.35"/>
+  <!-- Yin-yang dots -->
+  <circle cx="50" cy="27" r="4" fill="#c9a96e" opacity="0.25"/>
+  <circle cx="50" cy="73" r="4" fill="#4a7c59" opacity="0.25"/>
+
+  <!-- Yoga figure (left) - Downward Dog -->
+  <!-- Hips and arm -->
+  <line x1="16" y1="58" x2="28" y2="36" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <!-- Torso and back leg -->
+  <line x1="28" y1="36" x2="42" y2="60" stroke="#4a7c59" stroke-width="2" stroke-linecap="round"/>
+  <!-- Second arm -->
+  <line x1="18" y1="60" x2="28" y2="36" stroke="#4a7c59" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  <!-- Head hanging -->
+  <circle cx="20" cy="52" r="4" fill="#4a7c59" opacity="0.5"/>
+  <!-- Hands on ground -->
+  <circle cx="16" cy="59" r="2" fill="#4a7c59" opacity="0.25"/>
+  <circle cx="18" cy="61" r="2" fill="#4a7c59" opacity="0.25"/>
+  <!-- Feet on ground -->
+  <ellipse cx="42" cy="62" rx="3" ry="1.5" fill="#4a7c59" opacity="0.2"/>
+  <ellipse cx="40" cy="63" rx="3" ry="1.5" fill="#4a7c59" opacity="0.15"/>
+  <!-- Ground line hint -->
+  <path d="M12 64 Q28 62 46 64" fill="none" stroke="#4a7c59" stroke-width="0.6" opacity="0.2"/>
+
+  <!-- Tai Chi figure (right) - Brush Knee and Push -->
+  <!-- Head -->
+  <circle cx="68" cy="36" r="4.5" fill="#c9a96e" opacity="0.6"/>
+  <!-- Torso -->
+  <path d="M68 40.5 L67 56" fill="none" stroke="#c9a96e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Front leg -->
+  <path d="M67 56 L60 66 L58 76" fill="none" stroke="#c9a96e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Back leg -->
+  <path d="M67 56 L77 66 L83 76" fill="none" stroke="#c9a96e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Push hand -->
+  <path d="M68 46 Q63 44 58 44" fill="none" stroke="#c9a96e" stroke-width="2" stroke-linecap="round"/>
+  <!-- Palm -->
+  <line x1="56" y1="42" x2="56" y2="47" stroke="#c9a96e" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+  <!-- Brush knee hand -->
+  <path d="M68 46 Q72 52 70 60 Q68 66 62 68" fill="none" stroke="#c9a96e" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Hand near knee -->
+  <circle cx="61" cy="68" r="1.8" fill="#c9a96e" opacity="0.35"/>
+  <!-- Feet -->
+  <ellipse cx="57" cy="77.5" rx="3.5" ry="1.5" fill="#c9a96e" opacity="0.15"/>
+  <ellipse cx="84" cy="77.5" rx="3" ry="1.5" fill="#c9a96e" opacity="0.15"/>
+  <!-- Ground line hint -->
+  <path d="M54 80 Q70 78 88 80" fill="none" stroke="#c9a96e" stroke-width="0.6" opacity="0.2"/>
+
+  <!-- Flowing energy arc connecting the two figures -->
+  <path d="M38 42 Q50 28 58 44" fill="none" stroke="#7a9e7e" stroke-width="0.8" stroke-linecap="round" opacity="0.3" stroke-dasharray="3 3"/>
+</svg>
